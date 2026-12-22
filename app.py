@@ -10,13 +10,12 @@ st.set_page_config(
 )
 
 @st.cache_data
+@st.cache_data
 def load_data():
-   data = pd.read_csv("ess_dashboard_data.csv")
+    data = pd.read_csv("ess_dashboard_data.csv")
+
     data["saq01"] = data["saq01"].replace({
-        "Snnp": "SNNP",
-        "Benishangul Gumuz": "Benishangul Gumuz",
-        "Dire Dawa": "Dire Dawa",
-        "Addis Ababa": "Addis Ababa"
+        "Snnp": "SNNP"
     })
 
     return data
